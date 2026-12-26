@@ -1,0 +1,7 @@
+moviepy>=2.1
+imageio-ffmpeg
+edge-tts
+requests
+python-dotenv
+pillow
+numpy
