@@ -24,6 +24,12 @@ The project is currently being adapted to a new visual style for short videos. T
 
 The current implementation uses a **still image** as its visual reference. It generates motion for selected scenes; it does not yet take an uploaded animation file as a motion-reference input.
 
+## The videos this project creates
+
+I have used and iterated on this system to create complete short-form story videos, not just scripts or image sequences. Each video is built around a clear hook, escalating story beats, and a cliffhanger, then brought together with a consistent illustrated look, animated key moments, scene-by-scene narration, and original background music. The result is a cohesive, cinematic vertical short designed for platforms such as TikTok, Reels, and YouTube Shorts.
+
+The project is also evolving to fit a newer style of videos. The core pipeline is already in place, and the visual approach is being refined as the format develops.
+
 ## Setup
 
 Python 3.10+ is recommended.
